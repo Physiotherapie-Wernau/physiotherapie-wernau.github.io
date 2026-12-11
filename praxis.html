@@ -9,8 +9,8 @@
   <meta property="og:description" content="Freundlich – professionell – zuverlässig. Moderne Technik, individuelle Gesundheitslösungen und ein professionelles Team in Wernau (Neckar).">
   <meta property="og:type" content="website">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23035084'/%3E%3Cpath d='M16 6c-3.5 3-5 6-5 9.5S13 23 16 26c3-3 5-6.5 5-10.5S19.5 9 16 6z' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
-  <link rel="preconnect" href="index.html">
-  <link rel="preconnect" href="index.html" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -38,7 +38,7 @@
       <nav class="site-nav" id="site-nav" aria-label="Hauptnavigation">
         <ul>
           <li><a href="index.html">Start</a></li>
-          <li><a href="praxis.html" class="active">Praxis</a></li>
+          <li><a href="praxis.html" class="active" aria-current="page">Praxis</a></li>
           <li><a href="therapie.html">Therapie</a></li>
           <li><a href="team.html">Team</a></li>
           <li><a href="galerie.html">Galerie</a></li>
@@ -115,30 +115,27 @@
         </div>
 
         <h3 class="subheading reveal">Bildergalerie: Werfen Sie einen Blick in unsere Praxis</h3>
-        <div class="gallery" id="galerie">
+        <div class="gallery gallery--teaser" id="galerie">
           <button class="gallery-item reveal" data-index="0"><img src="assets/img%20(1).jpeg" alt="Praxisraum – Foto 1 von 8" loading="lazy" width="1600" height="1279"></button>
           <button class="gallery-item reveal tall" data-index="1"><img src="assets/img%20(3).jpeg" alt="Praxisraum – Foto 2 von 8" loading="lazy" width="1200" height="1600"></button>
           <button class="gallery-item reveal" data-index="2"><img src="assets/img%20(2).jpeg" alt="Praxisraum – Foto 3 von 8" loading="lazy" width="1600" height="1022"></button>
-          <button class="gallery-item reveal" data-index="3"><img src="assets/img%20(4).jpeg" alt="Praxisraum – Foto 4 von 8" loading="lazy" width="1600" height="1021"></button>
-          <button class="gallery-item reveal" data-index="4"><img src="assets/img%20(5).jpeg" alt="Praxisraum – Foto 5 von 8" loading="lazy" width="1600" height="1079"></button>
-          <button class="gallery-item reveal tall" data-index="5"><img src="assets/img%20(6).jpeg" alt="Praxisraum – Foto 6 von 8" loading="lazy" width="1600" height="1432"></button>
-          <button class="gallery-item reveal" data-index="6"><img src="assets/img%20(7).jpeg" alt="Praxisraum – Foto 7 von 8" loading="lazy" width="1600" height="1200"></button>
-          <button class="gallery-item reveal wide" data-index="7"><img src="assets/img%20(8).jpeg" alt="Praxisraum – Foto 8 von 8" loading="lazy" width="1600" height="716"></button>
         </div>
 
+        <p class="reveal"><a class="btn btn-outline" href="galerie.html">Alle Bilder in der Galerie</a></p>
+
         <h3 class="subheading reveal">Stoßwellentherapie</h3>
-        <p class="reveal">(klicken Sie hier, um mehr zu erfahren)</p>
         <p class="reveal">
           Gezielt eingesetzte Stoßwellen zur Behandlung schmerzhafter
           Bewegungsapparat-Beschwerden &ndash; nicht invasiv und mit langjähriger
           Erfahrung angewandt.
+          <a href="stoßwellentherapie.html">Mehr zur Stoßwellentherapie</a>
         </p>
 
         <h3 class="subheading reveal">Computergesteuerte, nicht operative Wirbelsäuledekompression / Traktion</h3>
-        <p class="reveal">(klicken Sie hier, um mehr zu erfahren)</p>
         <p class="reveal">
-          schonende, präzise gesteuerte Entlastung der Wirbelsäule &ndash; eine
+          Schonende, präzise gesteuerte Entlastung der Wirbelsäule &ndash; eine
           nicht operative Möglichkeit bei Bandscheiben- und Wirbelsäulenerkrankungen.
+          <a href="wirbelsauledekompression.html">Mehr zur Wirbelsäuledekompression</a>
         </p>
 
         <div class="callout reveal">
@@ -161,11 +158,10 @@
         </p>
         <div class="callout reveal">
           <p class="positions-title">Derzeit suchen wir:</p>
-          <p class="positions-note">Zurzeit gibt es keine Stellen frei.</p>
+          <p class="positions-note">Zurzeit sind alle Stellen besetzt.</p>
           <p>
-            Freie Stellen werden hier und auf unserer
-            <a href="index.html">ursprüngliche Website</a>
-            veröffentlicht.
+            Neue Stellen veröffentlichen wir auf der Seite
+            <a href="stellenangebote.html">Stellenangebote</a>.
           </p>
         </div>
       </div>
@@ -192,7 +188,7 @@
             </p>
           </div>
 
-          <address class="contact-card reveal">
+          <div class="contact-card reveal">
             <h3>Praxis für Physiotherapie</h3>
             <p class="contact-owner">Timofei Schimann</p>
             <p>
@@ -208,7 +204,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-5.4-7-11a7 7 0 1 1 14 0c0 5.6-7 11-7 11z" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
               Anfahrt planen
             </a>
-          </address>
+          </div>
         </div>
       </div>
     </section>
@@ -231,9 +227,9 @@
         <a href="impressum.html">Impressum</a>
         <a href="datenschutz.html">Datenschutzerklärung</a>
         <a href="sitemap.html">Sitemap</a>
-        <a href="index.html">Start</a>
+        <a href="stellenangebote.html">Stellenangebote</a>
       </nav>
-      <p class="footer-copy">&copy; <span id="year">2026</span> Praxis für Physiotherapie</p>
+      <p class="footer-copy">&copy; <span id="year">2026</span> Praxis für Physiotherapie Schimann</p>
     </div>
   </footer>
 

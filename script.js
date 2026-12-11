@@ -27,11 +27,15 @@
     }
   });
 
-  /* ---------- Active nav link while scrolling ---------- */
+  /* ---------- Active in-page anchor while scrolling ----------
+     Only in-page links (#id) are marked. Page links keep the active state
+     that the HTML sets for the current page. */
   var sections = Array.prototype.slice.call(document.querySelectorAll("main section[id]"));
-  var navLinks = Array.prototype.slice.call(nav.querySelectorAll("ul a"));
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll("ul a")).filter(function (link) {
+    return (link.getAttribute("href") || "").charAt(0) === "#";
+  });
 
-  if ("IntersectionObserver" in window) {
+  if (navLinks.length && "IntersectionObserver" in window) {
     var spy = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (!entry.isIntersecting) return;
@@ -73,11 +77,14 @@
   if (row) row.classList.add("today");
 
   /* ---------- Footer year ---------- */
-  document.getElementById("year").textContent = new Date().getFullYear();
+  var yearEl = document.getElementById("year");
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
 
   /* ---------- Lightbox ---------- */
   var items = Array.prototype.slice.call(document.querySelectorAll(".gallery-item"));
   var lightbox = document.getElementById("lightbox");
+  if (!lightbox || !items.length) return;
+
   var lbImg = lightbox.querySelector("img");
   var lbCaption = lightbox.querySelector("figcaption");
   var current = 0;

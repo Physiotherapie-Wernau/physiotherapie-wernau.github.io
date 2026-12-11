@@ -368,6 +368,25 @@ a:hover { color: var(--petrol-dark); }
 .callout p:last-child { margin-bottom: 0; }
 .callout a { font-weight: 600; }
 .positions-title { font-weight: 600; color: var(--petrol-dark); margin-bottom: 0.2rem; }
+
+/* ---------- Advantage cards (Startseite) ---------- */
+.advantages-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.2rem;
+  margin: 2rem 0 0;
+}
+.advantage-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.6rem 1.5rem;
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.advantage-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+.advantage-card h3 { font-size: 1.12rem; margin-bottom: 0.5rem; }
+.advantage-card p { margin: 0; color: var(--ink-soft); font-size: 0.98rem; }
 .positions-note { font-size: 1.1rem; font-style: italic; color: var(--ink-soft); }
 
 /* ---------- Gallery ---------- */
@@ -406,6 +425,10 @@ a:hover { color: var(--petrol-dark); }
   transition: opacity 0.25s ease;
 }
 .gallery-item:hover::after { opacity: 1; }
+
+/* kompakte Vorschau mit drei Bildern (z. B. auf der Praxis-Seite) */
+.gallery--teaser { grid-template-columns: repeat(3, 1fr); grid-auto-rows: 190px; }
+.gallery--teaser .gallery-item:nth-child(1) { grid-column: span 1; grid-row: span 1; }
 
 /* mosaic spans */
 .gallery-item:nth-child(1) { grid-column: span 2; grid-row: span 2; } /* img1 */
@@ -513,6 +536,27 @@ a:hover { color: var(--petrol-dark); }
 .hours-cta { margin-top: 2rem; color: var(--ink-soft); }
 .hours-cta a { font-weight: 600; }
 
+/* ---------- Anfahrt / Karte ---------- */
+.map-block { margin: 2.4rem 0 0; }
+.map-block iframe {
+  display: block;
+  width: 100%;
+  height: clamp(220px, 30vw, 300px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--sand-deep);
+  box-shadow: var(--shadow);
+  /* statische Vorschau: der Link unter der Karte öffnet die volle Karte */
+  pointer-events: none;
+}
+.map-block figcaption {
+  margin-top: 0.8rem;
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+.map-block figcaption a { font-weight: 600; }
+
 /* ---------- Contact ---------- */
 .contact-grid {
   display: grid;
@@ -521,6 +565,9 @@ a:hover { color: var(--petrol-dark); }
   align-items: start;
 }
 .contact-grid > * { min-width: 0; }
+
+/* Adressblock: <address> ist standardmäßig kursiv */
+.contact-right { font-style: normal; }
 
 .phone-block {
   display: inline-flex;

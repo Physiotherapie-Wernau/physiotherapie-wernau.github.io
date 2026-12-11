@@ -42,7 +42,7 @@
           <li><a href="therapie.html">Therapie</a></li>
           <li><a href="team.html">Team</a></li>
           <li><a href="galerie.html">Galerie</a></li>
-          <li><a href="oeffnungszeiten.html">Öffnungszeiten</a></li>
+          <li><a href="oeffnungszeiten.html" class="active" aria-current="page">Öffnungszeiten</a></li>
           <li><a href="kontakt.html">Kontakt</a></li>
         </ul>
         <a class="btn btn-primary nav-cta" href="tel:+49715337992">
@@ -59,96 +59,64 @@
     <section class="section section-alt" id="oeffnungszeiten">
       <div class="container narrow">
         <p class="eyebrow reveal">Öffnungszeiten</p>
-        <h2 class="reveal" id="oeffnungszeiten">Öffnungszeiten</h2>
+        <h2 class="reveal">Öffnungszeiten</h2>
         <p class="lead reveal">
-          Unsere Praxis ist Ihnen gegenüber offen und Sie können uns jederzeit
-          kontaktieren.
+          Zu diesen Zeiten sind wir für Sie da. Termine vergeben wir auch
+          außerhalb dieser Zeiten.
         </p>
 
-        <table class="oeffnungszeiten-table">
-          <caption>Öffnungszeiten der Praxis für Physiotherapie Schimann</caption>
-          <thead>
-            <tr>
-              <th>Tag</th>
-              <th>Zeit</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Montag</td>
-              <td>10:00 – 19:00</td>
-            </tr>
-            <tr>
-              <td>Dienstag</td>
-              <td>10:00 – 19:00</td>
-            </tr>
-            <tr>
-              <td>Mittwoch</td>
-              <td>10:00 – 19:00</td>
-            </tr>
-            <tr>
-              <td>Donnerstag</td>
-              <td>10:00 – 19:00</td>
-            </tr>
-            <tr>
-              <td>Freitag</td>
-              <td>10:00 – 14:00</td>
-            </tr>
-            <tr>
-              <td>Samstag</td>
-              <td>10:00 – 13:00</td>
-            </tr>
-          </tbody>
-        </table>
-
-        <div class="callout reveal">
-          <p>
-            Die Praxis ist technisch ausschließlich über die normalen Öffnungszeiten
-            erreichbar. Kontakt und Terminvereinbarung im Bedarfsfall über Telefon
-            und E-Mail, vorzugsweise online.
-          </p>
+        <div class="hours reveal">
+          <table>
+            <caption class="visually-hidden">Öffnungszeiten der Praxis für Physiotherapie Schimann</caption>
+            <tbody>
+              <tr data-day="1"><th scope="row">Montag</th><td>08:00 – 20:00 Uhr</td></tr>
+              <tr data-day="2"><th scope="row">Dienstag</th><td>08:00 – 19:00 Uhr</td></tr>
+              <tr data-day="3"><th scope="row">Mittwoch</th><td>08:00 – 12:00 Uhr</td></tr>
+              <tr data-day="4"><th scope="row">Donnerstag</th><td>08:00 – 19:00 Uhr</td></tr>
+              <tr data-day="5"><th scope="row">Freitag</th><td>08:00 – 14:00 Uhr</td></tr>
+            </tbody>
+          </table>
+          <p class="hours-note">Termine außerhalb dieser Zeiten nach Vereinbarung.</p>
         </div>
 
         <div class="callout reveal">
           <p>
-            Besuchen Sie uns: <a href="kontakt.html">Kontakt</a>
+            Terminvereinbarung telefonisch unter
+            <a href="tel:+49715337992">+49&nbsp;7153&nbsp;37992</a> oder per E-Mail an
+            <a href="mailto:physiospirit@gmx.net">physiospirit@gmx.net</a>.
           </p>
         </div>
 
-        <div class="callout reveal">
-          <p>
-            <a class="btn btn-outline" href="kontakt.html">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-5.4-7-11a7 7 0 1 1 14 0c0 5.6-7 11-7 11z" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
-              Kontaktformular öffnen
-            </a>
-          </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="tel:+49715337992">Jetzt anrufen</a>
+          <a class="btn btn-outline" href="kontakt.html">Kontakt und Anfahrt</a>
         </div>
       </div>
     </section>
 
     </main>
 
-    <footer class="site-footer">
-      <div class="container footer-inner">
-        <div class="footer-brand">
-          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
-            <rect width="32" height="32" rx="9" fill="var(--petrol)"/>
-            <path d="M16 6c-3.5 3-5 6-5 9.5S13 23 16 26c3-3 5-6.5 5-10.5S19.5 9 16 6z" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
-          </svg>
-          <span>
-            <strong>Praxis für Physiotherapie Schimann</strong>
-            <small>Bahnhofsplatz 9 · 73249 Wernau (Neckar)</small>
-          </span>
-        </div>
-        <nav class="footer-nav" aria-label="Rechtliches">
-          <a href="impressum.html">Impressum</a>
-          <a href="datenschutz.html">Datenschutzerklärung</a>
-          <a href="sitemap.html">Sitemap</a>
-          <a href="index.html">Start</a>
-        </nav>
-        <p class="footer-copy">&copy; <span id="year">2026</span> Praxis für Physiotherapie Schimann</p>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="9" fill="var(--petrol)"/>
+          <path d="M16 6c-3.5 3-5 6-5 9.5S13 23 16 26c3-3 5-6.5 5-10.5S19.5 9 16 6z" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span>
+          <strong>Praxis für Physiotherapie Schimann</strong>
+          <small>Bahnhofsplatz 9 · 73249 Wernau (Neckar)</small>
+        </span>
       </div>
-    </footer>
+      <nav class="footer-nav" aria-label="Rechtliches">
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutzerklärung</a>
+        <a href="sitemap.html">Sitemap</a>
+        <a href="stellenangebote.html">Stellenangebote</a>
+      </nav>
+      <p class="footer-copy">&copy; <span id="year">2026</span> Praxis für Physiotherapie Schimann</p>
+    </div>
+  </footer>
 
     <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Bildergalerie" hidden>
       <button class="lightbox-close" aria-label="Schließen">&times;</button>
