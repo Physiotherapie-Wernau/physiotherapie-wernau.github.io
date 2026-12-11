@@ -80,6 +80,20 @@
   var yearEl = document.getElementById("year");
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 
+  /* ---------- Karte erst nach Zustimmung laden (Zwei-Klick-Lösung) ---------- */
+  var mapConsent = document.querySelector(".map-consent");
+  if (mapConsent) {
+    var mapBtn = mapConsent.querySelector(".map-consent-btn");
+    mapBtn.addEventListener("click", function () {
+      var frame = document.createElement("iframe");
+      frame.src = mapConsent.getAttribute("data-map-src");
+      frame.loading = "lazy";
+      frame.referrerPolicy = "no-referrer-when-downgrade";
+      frame.setAttribute("aria-label", "Karte: Praxis für Physiotherapie Schimann, Bahnhofsplatz 9, 73249 Wernau (Neckar)");
+      mapConsent.replaceWith(frame);
+    });
+  }
+
   /* ---------- Lightbox ---------- */
   var items = Array.prototype.slice.call(document.querySelectorAll(".gallery-item"));
   var lightbox = document.getElementById("lightbox");
