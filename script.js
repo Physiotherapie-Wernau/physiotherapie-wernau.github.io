@@ -84,7 +84,9 @@
   var mapConsent = document.querySelector(".map-consent");
   if (mapConsent) {
     var mapBtn = mapConsent.querySelector(".map-consent-btn");
-    mapBtn.addEventListener("click", function () {
+    mapBtn.addEventListener("click", function (e) {
+      /* ohne JavaScript bleibt der Link als Rückfall erhalten */
+      e.preventDefault();
       var frame = document.createElement("iframe");
       frame.src = mapConsent.getAttribute("data-map-src");
       frame.loading = "lazy";

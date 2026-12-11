@@ -9,7 +9,7 @@
   <meta property="og:description" content="Praxis für Physiotherapie Schimann, Bahnhofsplatz 9, 73249 Wernau (Neckar). Telefon: +49 7153 37992, Fax: 07153 6121972, E-Mail: physiospirit@gmx.net.">
   <meta property="og:type" content="website">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23035084'/%3E%3Cpath d='M16 6c-3.5 3-5 6-5 9.5S13 23 16 26c3-3 5-6.5 5-10.5S19.5 9 16 6z' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
 
@@ -99,13 +99,19 @@
 
             <figure class="map-block reveal">
               <div class="map-consent" data-map-src="https://www.google.com/maps?q=Bahnhofsplatz%209%2C%2073249%20Wernau%20(Neckar)&amp;hl=de&amp;z=16&amp;output=embed">
+                <svg class="map-consent-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 21s-7-5.4-7-11a7 7 0 1 1 14 0c0 5.6-7 11-7 11z" fill="none" stroke="currentColor" stroke-width="1.6"/>
+                  <circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="1.6"/>
+                </svg>
                 <p class="map-consent-title">Karte von Google Maps</p>
                 <p class="map-consent-text">
                   Beim Laden der Karte werden Daten an Google übertragen, zum
                   Beispiel Ihre IP-Adresse. Details stehen in der
                   <a href="datenschutz.html#karte">Datenschutzerklärung</a>.
                 </p>
-                <button type="button" class="btn btn-primary map-consent-btn">Karte laden</button>
+                <a class="btn btn-primary map-consent-btn"
+                   href="https://www.google.com/maps/search/?api=1&amp;query=Bahnhofsplatz+9%2C+73249+Wernau+(Neckar)"
+                   target="_blank" rel="noopener">Karte laden</a>
               </div>
               <figcaption>
                 Praxis für Physiotherapie Schimann · Bahnhofsplatz 9 · 73249 Wernau (Neckar)<br>
@@ -175,7 +181,7 @@
       <button class="lightbox-next" aria-label="Nächstes Bild">&#10095;</button>
     </div>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=3"></script>
 
 </body>
 </html>

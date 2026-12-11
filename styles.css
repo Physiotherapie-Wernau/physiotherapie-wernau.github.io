@@ -650,14 +650,22 @@ a:hover { color: var(--petrol-dark); }
 .map-consent {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
+  align-items: center;
   justify-content: center;
-  gap: 0.4rem;
-  min-height: clamp(220px, 30vw, 300px);
+  text-align: center;
+  gap: 0.5rem;
+  height: clamp(220px, 30vw, 300px);
   padding: 1.6rem;
-  border: 1px dashed var(--line);
+  border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--sand-deep);
+  box-shadow: var(--shadow);
+}
+.map-consent-icon {
+  width: 34px;
+  height: 34px;
+  color: var(--petrol);
+  margin-bottom: 0.2rem;
 }
 .map-consent-title {
   margin: 0;
@@ -666,7 +674,8 @@ a:hover { color: var(--petrol-dark); }
   color: var(--petrol-dark);
 }
 .map-consent-text {
-  margin: 0 0 0.6rem;
+  margin: 0 0 0.8rem;
+  max-width: 42ch;
   font-size: 0.92rem;
   line-height: 1.6;
   color: var(--ink-soft);
